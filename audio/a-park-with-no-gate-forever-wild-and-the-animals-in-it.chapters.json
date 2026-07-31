@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "The park with no gate"
+    },
+    {
+      "startTime": 159.8,
+      "title": "Forever Wild"
+    },
+    {
+      "startTime": 428.2,
+      "title": "The numbers worth having"
+    },
+    {
+      "startTime": 553.4,
+      "title": "Black bears and Yellow-Yellow"
+    },
+    {
+      "startTime": 800.6,
+      "title": "The moose came back by themselves"
+    },
+    {
+      "startTime": 1015.2,
+      "title": "Loons and their four voices"
+    },
+    {
+      "startTime": 1279.8,
+      "title": "Beavers, the keystone builders"
+    },
+    {
+      "startTime": 1455.3,
+      "title": "Teach-it time: a name that's an insult"
+    },
+    {
+      "startTime": 1485.3,
+      "title": "Window safari and open the weekend"
+    }
+  ]
+}

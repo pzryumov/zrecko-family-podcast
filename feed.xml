@@ -46,5 +46,18 @@
       <itunes:duration>00:19:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 4: A Park With No Gate: Forever Wild and the Animals in It</title>
+      <itunes:title>A Park With No Gate: Forever Wild and the Animals in It</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Anna and Magnus drive the family into a six-million-acre park with no gate, no ticket and no closing time - and meet the bear who cracked the un-openable box, the moose that walked home, a loon with four voices, and the little beaver that builds the whole place.</description>
+      <itunes:summary>Anna and Magnus drive the family into a six-million-acre park with no gate, no ticket and no closing time - and meet the bear who cracked the un-openable box, the moose that walked home, a loon with four voices, and the little beaver that builds the whole place.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/a-park-with-no-gate-forever-wild-and-the-animals-in-it.mp3" length="21223655" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep04</guid>
+      <pubDate>Fri, 31 Jul 2026 18:01:28 +0000</pubDate>
+      <itunes:duration>00:28:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
