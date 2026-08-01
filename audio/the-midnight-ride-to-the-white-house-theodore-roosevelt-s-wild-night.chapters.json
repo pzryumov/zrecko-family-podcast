@@ -1,0 +1,37 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "A man racing through the dark"
+    },
+    {
+      "startTime": 168.9,
+      "title": "The sickly kid who built a body"
+    },
+    {
+      "startTime": 198.9,
+      "title": "September 6: the shot in Buffalo"
+    },
+    {
+      "startTime": 508.7,
+      "title": "The highest mountain in New York"
+    },
+    {
+      "startTime": 690.7,
+      "title": "The midnight ride"
+    },
+    {
+      "startTime": 963.6,
+      "title": "The youngest president, and what he saved"
+    },
+    {
+      "startTime": 1090.2,
+      "title": "Teach-it time: buckboard, telegram, Tahawus"
+    },
+    {
+      "startTime": 1120.2,
+      "title": "Challenge and goodbye to the weekend"
+    }
+  ]
+}

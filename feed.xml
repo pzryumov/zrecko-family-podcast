@@ -85,5 +85,18 @@
       <itunes:duration>00:36:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 6: The Midnight Ride to the White House: Theodore Roosevelt's Wild Night</title>
+      <itunes:title>The Midnight Ride to the White House: Theodore Roosevelt's Wild Night</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>On a rainy September night in 1901 a man raced a horse-drawn wagon down a dark Adirondack mountain road - and he was already President of the United States without knowing it - as Anna and Magnus close out the family's Adirondacks weekend with Theodore Roosevelt's wild ride.</description>
+      <itunes:summary>On a rainy September night in 1901 a man raced a horse-drawn wagon down a dark Adirondack mountain road - and he was already President of the United States without knowing it - as Anna and Magnus close out the family's Adirondacks weekend with Theodore Roosevelt's wild ride.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-midnight-ride-to-the-white-house-theodore-roosevelt-s-wild-night.mp3" length="17364678" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep06</guid>
+      <pubDate>Sat, 01 Aug 2026 01:10:26 +0000</pubDate>
+      <itunes:duration>00:23:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
