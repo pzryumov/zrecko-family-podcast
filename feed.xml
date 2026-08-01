@@ -72,5 +72,18 @@
       <itunes:duration>00:28:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 5: The Town That Beat the World Twice: The Lake Placid Olympics</title>
+      <itunes:title>The Town That Beat the World Twice: The Lake Placid Olympics</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>A village of 2,200 people hosted the entire Winter Olympics - twice - and Anna and Magnus preview the arena, the sleds, and the museum the family can walk into tomorrow: the strange warm-weather 1932 Games, the Miracle on Ice, Eric Heiden's five golds, and three generations of one hometown family.</description>
+      <itunes:summary>A village of 2,200 people hosted the entire Winter Olympics - twice - and Anna and Magnus preview the arena, the sleds, and the museum the family can walk into tomorrow: the strange warm-weather 1932 Games, the Miracle on Ice, Eric Heiden's five golds, and three generations of one hometown family.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-town-that-beat-the-world-twice-the-lake-placid-olympics.mp3" length="27021663" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep05</guid>
+      <pubDate>Fri, 31 Jul 2026 20:49:46 +0000</pubDate>
+      <itunes:duration>00:36:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>

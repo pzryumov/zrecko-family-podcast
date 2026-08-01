@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "The Impossible Question"
+    },
+    {
+      "startTime": 163.0,
+      "title": "Olympics 101"
+    },
+    {
+      "startTime": 271.6,
+      "title": "1932: How a Tiny Town Got the Games"
+    },
+    {
+      "startTime": 301.6,
+      "title": "1932: The Snow Crisis and the Strange Golds"
+    },
+    {
+      "startTime": 836.3,
+      "title": "1980: The Miracle on Ice"
+    },
+    {
+      "startTime": 866.3,
+      "title": "1980: The Other Astonishing Things"
+    },
+    {
+      "startTime": 1466.4,
+      "title": "The Shea Family, Three Generations"
+    },
+    {
+      "startTime": 1496.4,
+      "title": "How the Sports Actually Work"
+    },
+    {
+      "startTime": 1881.7,
+      "title": "The Bridge to Your Sports, and the Challenge"
+    }
+  ]
+}
