@@ -137,5 +137,18 @@
       <itunes:duration>00:27:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 10: A Forest in a Fish Tank: The Monterey Bay Aquarium</title>
+      <itunes:title>A Forest in a Fish Tank: The Monterey Bay Aquarium</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Before walking into the Monterey Bay Aquarium: why it was built in an old sardine cannery, how a garage engineer gave an indoor kelp forest its heartbeat, the sea otters that hid for decades and the foster mothers raising orphan pups today, a 24-armed sea star on its way back, and a canyon two and a half miles deep just off the beach.</description>
+      <itunes:summary>Before walking into the Monterey Bay Aquarium: why it was built in an old sardine cannery, how a garage engineer gave an indoor kelp forest its heartbeat, the sea otters that hid for decades and the foster mothers raising orphan pups today, a 24-armed sea star on its way back, and a canyon two and a half miles deep just off the beach.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/a-forest-in-a-fish-tank-the-monterey-bay-aquarium.mp3" length="21178736" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep10</guid>
+      <pubDate>Sun, 20 Dec 2026 17:30:00 +0000</pubDate>
+      <itunes:duration>00:28:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>

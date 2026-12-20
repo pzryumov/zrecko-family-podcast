@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "A Forest Behind Glass"
+    },
+    {
+      "startTime": 128.7,
+      "title": "The Fish Factory"
+    },
+    {
+      "startTime": 325.8,
+      "title": "The Garage Man Builds an Aquarium"
+    },
+    {
+      "startTime": 450.1,
+      "title": "Kelp: Two Feet a Day"
+    },
+    {
+      "startTime": 556.6,
+      "title": "The Heartbeat Machine"
+    },
+    {
+      "startTime": 704.4,
+      "title": "Sea Otters: A Million Hairs"
+    },
+    {
+      "startTime": 883.8,
+      "title": "The Secret Fifty"
+    },
+    {
+      "startTime": 1036.9,
+      "title": "Otter Foster Mothers"
+    },
+    {
+      "startTime": 1113.6,
+      "title": "The Keystone and the Missing Sea Star"
+    },
+    {
+      "startTime": 1309.4,
+      "title": "The Canyon Under the Bay"
+    },
+    {
+      "startTime": 1469.3,
+      "title": "The Open Sea and the White Shark"
+    },
+    {
+      "startTime": 1609.1,
+      "title": "Three Missions"
+    }
+  ]
+}
