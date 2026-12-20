@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "A Troll Under the Bridge"
+    },
+    {
+      "startTime": 132.3,
+      "title": "The Bay Bridge and Its Guardian"
+    },
+    {
+      "startTime": 393.2,
+      "title": "The Bay That Hid"
+    },
+    {
+      "startTime": 554.9,
+      "title": "A Gate Named Before the Gold"
+    },
+    {
+      "startTime": 640.1,
+      "title": "Whoa Fact: Ships Under the Skyscrapers"
+    },
+    {
+      "startTime": 835.8,
+      "title": "1906: The Morning the Ground Moved"
+    },
+    {
+      "startTime": 964.9,
+      "title": "The Impossible Orange Bridge"
+    },
+    {
+      "startTime": 1253.7,
+      "title": "Karl the Fog and the Rope Under the Street"
+    },
+    {
+      "startTime": 1440.5,
+      "title": "Alcatraz, Sea Lions, and San Francisco Five"
+    }
+  ]
+}

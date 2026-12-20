@@ -98,5 +98,18 @@
       <itunes:duration>00:23:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 8: The Bay That Hid for 200 Years: San Francisco</title>
+      <itunes:title>The Bay That Hid for 200 Years: San Francisco</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>A day in San Francisco, starting on the Bay Bridge - and the steel troll that guards it. Anna and Magnus tell how a giant bay hid from sailing ships for two centuries, why Gold Rush ships are buried under the skyscrapers, how the city rose after 1906, and how the Golden Gate Bridge, the cable cars, and the Pier 39 sea lions got here.</description>
+      <itunes:summary>A day in San Francisco, starting on the Bay Bridge - and the steel troll that guards it. Anna and Magnus tell how a giant bay hid from sailing ships for two centuries, why Gold Rush ships are buried under the skyscrapers, how the city rose after 1906, and how the Golden Gate Bridge, the cable cars, and the Pier 39 sea lions got here.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-bay-that-hid-for-200-years-san-francisco.mp3" length="20918862" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep08</guid>
+      <pubDate>Sun, 20 Dec 2026 17:10:00 +0000</pubDate>
+      <itunes:duration>00:28:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
