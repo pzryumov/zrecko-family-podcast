@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Does a Horse Ever Fly?"
+    },
+    {
+      "startTime": 126.2,
+      "title": "The Crack Beside the Freeway"
+    },
+    {
+      "startTime": 177.3,
+      "title": "Twelve Cameras and the First Movie"
+    },
+    {
+      "startTime": 429.8,
+      "title": "The Boy the School Is Named For"
+    },
+    {
+      "startTime": 611.9,
+      "title": "The Statue That Dove Head-First"
+    },
+    {
+      "startTime": 671.6,
+      "title": "The Dish and the Two-Mile Machine"
+    },
+    {
+      "startTime": 855.6,
+      "title": "The Garage and the Coin Toss"
+    },
+    {
+      "startTime": 997.8,
+      "title": "Why It Is Called Silicon"
+    },
+    {
+      "startTime": 1153.2,
+      "title": "BackRub, a Wooden Mouse, and Pong"
+    },
+    {
+      "startTime": 1363.4,
+      "title": "Robot Cars"
+    },
+    {
+      "startTime": 1463.4,
+      "title": "Bears Against Trees: The Final Score"
+    }
+  ]
+}
