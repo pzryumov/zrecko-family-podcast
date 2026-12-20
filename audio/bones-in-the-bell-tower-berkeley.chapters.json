@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "A Tower With a Secret"
+    },
+    {
+      "startTime": 122.4,
+      "title": "The Campanile and Its Bones"
+    },
+    {
+      "startTime": 379.9,
+      "title": "What a University Is For"
+    },
+    {
+      "startTime": 433.5,
+      "title": "The Robe, the Square Hat, and Commencement"
+    },
+    {
+      "startTime": 625.2,
+      "title": "A T. rex and the Asteroid Mystery"
+    },
+    {
+      "startTime": 778.5,
+      "title": "The Hand-Sized Atom Smasher"
+    },
+    {
+      "startTime": 965.8,
+      "title": "The Stadium on a Crack"
+    },
+    {
+      "startTime": 1068.6,
+      "title": "The Stolen Axe and The Play"
+    },
+    {
+      "startTime": 1384.5,
+      "title": "Thirty-Two Hours Around a Police Car"
+    },
+    {
+      "startTime": 1505.9,
+      "title": "The Auntie Quiz"
+    }
+  ]
+}
