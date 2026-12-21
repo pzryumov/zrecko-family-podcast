@@ -3,42 +3,46 @@
   "chapters": [
     {
       "startTime": 0.0,
+      "title": "Five Stories and Three Things to Spot"
+    },
+    {
+      "startTime": 67.3,
       "title": "A Tower With a Secret"
     },
     {
-      "startTime": 122.4,
+      "startTime": 164.7,
       "title": "The Campanile and Its Bones"
     },
     {
-      "startTime": 379.9,
+      "startTime": 387.2,
       "title": "What a University Is For"
     },
     {
-      "startTime": 433.5,
+      "startTime": 431.9,
       "title": "The Robe, the Square Hat, and Commencement"
     },
     {
-      "startTime": 625.2,
+      "startTime": 597.7,
       "title": "A T. rex and the Asteroid Mystery"
     },
     {
-      "startTime": 778.5,
+      "startTime": 730.6,
       "title": "The Hand-Sized Atom Smasher"
     },
     {
-      "startTime": 965.8,
+      "startTime": 892.9,
       "title": "The Stadium on a Crack"
     },
     {
-      "startTime": 1068.6,
+      "startTime": 979.3,
       "title": "The Stolen Axe and The Play"
     },
     {
-      "startTime": 1384.5,
+      "startTime": 1237.1,
       "title": "Thirty-Two Hours Around a Police Car"
     },
     {
-      "startTime": 1505.9,
+      "startTime": 1348.8,
       "title": "The Auntie Quiz"
     }
   ]
