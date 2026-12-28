@@ -189,5 +189,31 @@
       <itunes:duration>00:23:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 15: A Lap Around the Sun: The Story of New Year</title>
+      <itunes:title>A Lap Around the Sun: The Story of New Year</itunes:title>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>At midnight on New Year's Eve nothing in the sky changes - so who decided the year starts there? Anna and Magnus follow the answer from a two-faced Roman god and a 445-day year to the eleven days America deleted, the wave of midnight that begins on Christmas Island, why a ball drops in Times Square, and what the world does at twelve: grapes, bells, suitcases, and a plunge into Lake George.</description>
+      <itunes:summary>At midnight on New Year's Eve nothing in the sky changes - so who decided the year starts there? Anna and Magnus follow the answer from a two-faced Roman god and a 445-day year to the eleven days America deleted, the wave of midnight that begins on Christmas Island, why a ball drops in Times Square, and what the world does at twelve: grapes, bells, suitcases, and a plunge into Lake George.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/a-lap-around-the-sun-the-story-of-new-year.mp3" length="17924556" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep15</guid>
+      <pubDate>Mon, 28 Dec 2026 15:30:00 +0000</pubDate>
+      <itunes:duration>00:24:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ep 16: The Queen of Lakes and Her Secret Fleet: Lake George</title>
+      <itunes:title>The Queen of Lakes and Her Secret Fleet: Lake George</itunes:title>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>A seven-sided warship has sat upright on the bottom of Lake George since 1758 - sunk on purpose by its own crew. Anna and Magnus tell why two kings fought over a lake, the day a thousand boats covered it from shore to shore, the fleet hidden under the ice, the bookseller who dragged sixty cannons through the snow, where the Ticonderoga pencil got its name, and what the lake does in winter.</description>
+      <itunes:summary>A seven-sided warship has sat upright on the bottom of Lake George since 1758 - sunk on purpose by its own crew. Anna and Magnus tell why two kings fought over a lake, the day a thousand boats covered it from shore to shore, the fleet hidden under the ice, the bookseller who dragged sixty cannons through the snow, where the Ticonderoga pencil got its name, and what the lake does in winter.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-queen-of-lakes-and-her-secret-fleet-lake-george.mp3" length="15804326" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep16</guid>
+      <pubDate>Mon, 28 Dec 2026 15:40:00 +0000</pubDate>
+      <itunes:duration>00:21:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
