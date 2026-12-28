@@ -150,5 +150,44 @@
       <itunes:duration>00:27:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 12: By a Fingertip: Swimming, Michael Phelps, and Katie Ledecky</title>
+      <itunes:title>By a Fingertip: Swimming, Michael Phelps, and Katie Ledecky</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>For two young swimmers learning the strokes: why the pool is built the way it is, where the four strokes came from (butterfly was born from rule-bending breaststrokers), and the two greatest swimmers ever. Michael Phelps would not put his face in the water at seven and won a gold by one hundredth of a second; Katie Ledecky began by resting on the lane rope and owns the thirteen fastest miles ever swum.</description>
+      <itunes:summary>For two young swimmers learning the strokes: why the pool is built the way it is, where the four strokes came from (butterfly was born from rule-bending breaststrokers), and the two greatest swimmers ever. Michael Phelps would not put his face in the water at seven and won a gold by one hundredth of a second; Katie Ledecky began by resting on the lane rope and owns the thirteen fastest miles ever swum.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/by-a-fingertip-swimming-phelps-and-ledecky.mp3" length="23839835" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep12</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
+      <itunes:duration>00:32:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ep 13: Love Means Nothing: Tennis, the Grand Slams, and the Greatest Players</title>
+      <itunes:title>Love Means Nothing: Tennis, the Grand Slams, and the Greatest Players</itunes:title>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>For two young tennis players: the six-hundred-year-old scoring nobody can explain, a match that lasted three days, and the four Grand Slams on their three different floors. Then the greats - Roger Federer the ball boy with a temper, Rafael Nadal and his footprint in the clay, Novak Djokovic who practiced in an empty swimming pool, and Serena and Venus Williams, who learned on a cracked public court and are still playing.</description>
+      <itunes:summary>For two young tennis players: the six-hundred-year-old scoring nobody can explain, a match that lasted three days, and the four Grand Slams on their three different floors. Then the greats - Roger Federer the ball boy with a temper, Rafael Nadal and his footprint in the clay, Novak Djokovic who practiced in an empty swimming pool, and Serena and Venus Williams, who learned on a cracked public court and are still playing.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/love-means-nothing-tennis-and-the-grand-slams.mp3" length="20767428" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep13</guid>
+      <pubDate>Mon, 28 Dec 2026 15:10:00 +0000</pubDate>
+      <itunes:duration>00:28:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ep 14: The Ditch That Built New York: The Erie Canal</title>
+      <itunes:title>The Ditch That Built New York: The Erie Canal</itunes:title>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>The canal in the family's own village is empty every winter - because somebody dug it. Anna and Magnus tell how a plan written in a jail cell and mocked as Clinton's Ditch became 363 miles of hand-dug waterway: stump pullers, a staircase of water locks, mules and the children who drove them, cannons relaying the news across the state, and how one ditch made New York City and Rochester.</description>
+      <itunes:summary>The canal in the family's own village is empty every winter - because somebody dug it. Anna and Magnus tell how a plan written in a jail cell and mocked as Clinton's Ditch became 363 miles of hand-dug waterway: stump pullers, a staircase of water locks, mules and the children who drove them, cannons relaying the news across the state, and how one ditch made New York City and Rochester.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-ditch-that-built-new-york-the-erie-canal.mp3" length="17430528" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep14</guid>
+      <pubDate>Mon, 28 Dec 2026 15:20:00 +0000</pubDate>
+      <itunes:duration>00:23:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
