@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "One of the Snowiest Places There Is"
+    },
+    {
+      "startTime": 119.9,
+      "title": "The Three Parts of the Machine"
+    },
+    {
+      "startTime": 243.6,
+      "title": "Whoa Fact: Blizzard Here, Sunshine There"
+    },
+    {
+      "startTime": 306.1,
+      "title": "The Snow City and Tug Hill"
+    },
+    {
+      "startTime": 401.8,
+      "title": "The Record That Did Not Count"
+    },
+    {
+      "startTime": 496.0,
+      "title": "When the Machine Switches Off"
+    },
+    {
+      "startTime": 567.1,
+      "title": "A Speck of Dust and Six Arms"
+    },
+    {
+      "startTime": 639.9,
+      "title": "Snowflake Bentley"
+    },
+    {
+      "startTime": 734.1,
+      "title": "White, Quiet, and Warm"
+    },
+    {
+      "startTime": 866.9,
+      "title": "Snowball Snow and Dog Paw Snow"
+    },
+    {
+      "startTime": 967.8,
+      "title": "Salt From Under a Lake"
+    },
+    {
+      "startTime": 1112.7,
+      "title": "Count the Arms"
+    }
+  ]
+}

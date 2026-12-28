@@ -215,5 +215,31 @@
       <itunes:duration>00:21:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 17: The Snow Machine: Why It Snows So Much Where You Live</title>
+      <itunes:title>The Snow Machine: Why It Snows So Much Where You Live</itunes:title>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>The family's corner of New York is one of the snowiest places in the country, and the reason is a machine two hundred miles long: Lake Ontario. Anna and Magnus explain lake-effect snow and its narrow bands, the city that gets ten feet a winter, a record that did not count, how a speck of dust becomes a six-armed snowflake, why snow is white, quiet and warm, and the salt mine under a lake.</description>
+      <itunes:summary>The family's corner of New York is one of the snowiest places in the country, and the reason is a machine two hundred miles long: Lake Ontario. Anna and Magnus explain lake-effect snow and its narrow bands, the city that gets ten feet a winter, a record that did not count, how a speck of dust becomes a six-armed snowflake, why snow is white, quiet and warm, and the salt mine under a lake.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-snow-machine-lake-effect-snow.mp3" length="15102564" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep17</guid>
+      <pubDate>Mon, 28 Dec 2026 15:50:00 +0000</pubDate>
+      <itunes:duration>00:20:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ep 18: Driving Through the Longhouse: The Haudenosaunee</title>
+      <itunes:title>Driving Through the Longhouse: The Haudenosaunee</itunes:title>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>The road across New York runs down the middle of an invisible house two hundred miles long. Anna and Magnus introduce the Haudenosaunee, the people of the longhouse: five nations from the Western Door to the Eastern, the Peacemaker and the bundle of arrows, fifty leaders who must all agree, the clan mothers who choose them, wampum, the Three Sisters, lacrosse and snowsnake - and a people who are still here.</description>
+      <itunes:summary>The road across New York runs down the middle of an invisible house two hundred miles long. Anna and Magnus introduce the Haudenosaunee, the people of the longhouse: five nations from the Western Door to the Eastern, the Peacemaker and the bundle of arrows, fifty leaders who must all agree, the clan mothers who choose them, wampum, the Three Sisters, lacrosse and snowsnake - and a people who are still here.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/driving-through-the-longhouse-the-haudenosaunee.mp3" length="17771870" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep18</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
+      <itunes:duration>00:24:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
