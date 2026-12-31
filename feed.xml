@@ -254,5 +254,18 @@
       <itunes:duration>00:26:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 20: The Circle Hidden in Your Ski: How Skiing Works</title>
+      <itunes:title>The Circle Hidden in Your Ski: How Skiing Works</itunes:title>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>How skiing actually works, for two kids learning at Bristol Mountain. Nobody fully knows why ice is slippery, but a ski melts its own path as it goes; every ski has a waist and a giant circle hidden in its edge; pizza scrapes and french fries glide, and turning is the real brake. Plus the stubborn inventors behind metal skis, plastic boots and bindings that let go, why easy is a green circle, five rules of the hill, how to ride a chairlift, and how to fall and get up.</description>
+      <itunes:summary>How skiing actually works, for two kids learning at Bristol Mountain. Nobody fully knows why ice is slippery, but a ski melts its own path as it goes; every ski has a waist and a giant circle hidden in its edge; pizza scrapes and french fries glide, and turning is the real brake. Plus the stubborn inventors behind metal skis, plastic boots and bindings that let go, why easy is a green circle, five rules of the hill, how to ride a chairlift, and how to fall and get up.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-circle-hidden-in-your-ski-how-skiing-works.mp3" length="19718108" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep20</guid>
+      <pubDate>Thu, 31 Dec 2026 04:40:00 +0000</pubDate>
+      <itunes:duration>00:26:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
