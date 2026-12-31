@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Skis in a Ditch"
+    },
+    {
+      "startTime": 123.8,
+      "title": "Older Than the Wheel"
+    },
+    {
+      "startTime": 264.7,
+      "title": "Invented for Dinner"
+    },
+    {
+      "startTime": 399.9,
+      "title": "Horsehair Skis and One Pole"
+    },
+    {
+      "startTime": 509.1,
+      "title": "A Split Stick and Two Ski Gods"
+    },
+    {
+      "startTime": 665.0,
+      "title": "The Baby Prince"
+    },
+    {
+      "startTime": 865.1,
+      "title": "The Real, Original Slalom"
+    },
+    {
+      "startTime": 1052.6,
+      "title": "The Mailman Who Was Never Paid"
+    },
+    {
+      "startTime": 1143.6,
+      "title": "Greased Lightning"
+    },
+    {
+      "startTime": 1216.0,
+      "title": "The Barrel Maker's Skis and the Pizza"
+    },
+    {
+      "startTime": 1413.2,
+      "title": "The Inferno"
+    },
+    {
+      "startTime": 1546.4,
+      "title": "Blueberry Soup and Painted Mustaches"
+    },
+    {
+      "startTime": 1610.7,
+      "title": "Old or New"
+    }
+  ]
+}

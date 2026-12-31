@@ -293,5 +293,18 @@
       <itunes:duration>00:25:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 23: Older Than the Pyramids: Eight Thousand Years on Skis</title>
+      <itunes:title>Older Than the Pyramids: Eight Thousand Years on Skis</itunes:title>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Where skiing came from, with Magnus as the expert for once. Skis older than the wheel, an elk carved on the bottom of a board, hunters on horsehair skis, two Norse ski gods, a baby prince carried through a blizzard, the farmer who skied a hundred and twenty miles to a race and won it, a mailman who was never paid, secret wax called Greased Lightning, and the boy with barrel-maker's skis who put the pizza first in every ski lesson.</description>
+      <itunes:summary>Where skiing came from, with Magnus as the expert for once. Skis older than the wheel, an elk carved on the bottom of a board, hunters on horsehair skis, two Norse ski gods, a baby prince carried through a blizzard, the farmer who skied a hundred and twenty miles to a race and won it, a mailman who was never paid, secret wax called Greased Lightning, and the boy with barrel-maker's skis who put the pizza first in every ski lesson.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/older-than-the-pyramids-eight-thousand-years-on-skis.mp3" length="21287761" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep23</guid>
+      <pubDate>Thu, 31 Dec 2026 05:08:00 +0000</pubDate>
+      <itunes:duration>00:28:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
