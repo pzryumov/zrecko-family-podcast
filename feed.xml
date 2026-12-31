@@ -241,5 +241,18 @@
       <itunes:duration>00:24:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 19: Launching Pad: Bristol Mountain, the Ski Hill Named for Space</title>
+      <itunes:title>Launching Pad: Bristol Mountain, the Ski Hill Named for Space</itunes:title>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>The first of a winter set about downhill skiing: a tour of Bristol Mountain, where the kids are learning. Anna and Magnus cover its twelve hundred feet of vertical, the glacier that made the hill steep, the muddy opening day of 1964, forty trails named for comets, bears and a galaxy, the latest opening in the mountain's history this very winter, snow trains and the first ski patrols, and an Olympic champion who started at the bottom at three years old.</description>
+      <itunes:summary>The first of a winter set about downhill skiing: a tour of Bristol Mountain, where the kids are learning. Anna and Magnus cover its twelve hundred feet of vertical, the glacier that made the hill steep, the muddy opening day of 1964, forty trails named for comets, bears and a galaxy, the latest opening in the mountain's history this very winter, snow trains and the first ski patrols, and an Olympic champion who started at the bottom at three years old.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/launching-pad-bristol-mountain.mp3" length="19703293" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep19</guid>
+      <pubDate>Thu, 31 Dec 2026 04:30:00 +0000</pubDate>
+      <itunes:duration>00:26:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>

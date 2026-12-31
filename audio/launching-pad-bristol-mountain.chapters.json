@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Have You Ever Ridden a Comet?"
+    },
+    {
+      "startTime": 144.4,
+      "title": "Four Statues of Liberty"
+    },
+    {
+      "startTime": 272.2,
+      "title": "Blame a Glacier"
+    },
+    {
+      "startTime": 436.6,
+      "title": "Opening Day in the Mud"
+    },
+    {
+      "startTime": 567.5,
+      "title": "Name That Trail"
+    },
+    {
+      "startTime": 966.2,
+      "title": "From the Launching Pad to the Milky Way"
+    },
+    {
+      "startTime": 1119.6,
+      "title": "The Latest Opening Ever"
+    },
+    {
+      "startTime": 1254.4,
+      "title": "Snow Trains and Ski Patrols"
+    },
+    {
+      "startTime": 1369.1,
+      "title": "Blue Suspenders"
+    },
+    {
+      "startTime": 1441.0,
+      "title": "A Champion From Your Village"
+    },
+    {
+      "startTime": 1509.9,
+      "title": "Three Missions"
+    }
+  ]
+}
