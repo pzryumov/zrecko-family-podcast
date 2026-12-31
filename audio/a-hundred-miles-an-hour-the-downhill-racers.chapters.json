@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Take Away the Car"
+    },
+    {
+      "startTime": 103.3,
+      "title": "One Run, One Chance"
+    },
+    {
+      "startTime": 245.7,
+      "title": "The Mousetrap"
+    },
+    {
+      "startTime": 326.3,
+      "title": "The Dog's Head and the Tunnel"
+    },
+    {
+      "startTime": 453.6,
+      "title": "The Bricklayer"
+    },
+    {
+      "startTime": 618.5,
+      "title": "The Boy Who Skied to School"
+    },
+    {
+      "startTime": 706.8,
+      "title": "Lindsey Vonn"
+    },
+    {
+      "startTime": 868.4,
+      "title": "Four Hundredths"
+    },
+    {
+      "startTime": 924.6,
+      "title": "A Tie, and a Broken Clock"
+    },
+    {
+      "startTime": 1031.3,
+      "title": "Three Golds and a Back Yard Hill"
+    },
+    {
+      "startTime": 1157.0,
+      "title": "Racing by Listening"
+    },
+    {
+      "startTime": 1292.3,
+      "title": "Faster Than Falling"
+    }
+  ]
+}

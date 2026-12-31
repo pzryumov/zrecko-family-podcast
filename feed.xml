@@ -319,5 +319,18 @@
       <itunes:duration>00:24:04</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 25: A Hundred Miles an Hour: The Downhill Racers</title>
+      <itunes:title>A Hundred Miles an Hour: The Downhill Racers</itunes:title>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>The second racing episode: the fastest people on snow. One run, one chance, ninety miles an hour in a tuck. The Mousetrap, the Dog's Head and a tunnel under a train; the bricklayer who flew through two fences and won two golds that week; the boy who skied to school; Lindsey Vonn's comeback at forty-one, told gently; a win by four hundredths; a tie for gold; racers who follow a guide's voice down the mountain; and the skier who went faster than falling.</description>
+      <itunes:summary>The second racing episode: the fastest people on snow. One run, one chance, ninety miles an hour in a tuck. The Mousetrap, the Dog's Head and a tunnel under a train; the bricklayer who flew through two fences and won two golds that week; the boy who skied to school; Lindsey Vonn's comeback at forty-one, told gently; a win by four hundredths; a tie for gold; racers who follow a guide's voice down the mountain; and the skier who went faster than falling.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/a-hundred-miles-an-hour-the-downhill-racers.mp3" length="18349573" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep25</guid>
+      <pubDate>Thu, 31 Dec 2026 05:25:00 +0000</pubDate>
+      <itunes:duration>00:24:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
