@@ -267,5 +267,18 @@
       <itunes:duration>00:26:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 21: The Last Jump: Flips, Twists, and the Flying Skiers of Your Mountain</title>
+      <itunes:title>The Last Jump: Flips, Twists, and the Flying Skiers of Your Mountain</itunes:title>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Bristol Mountain's secret superpower is aerial skiing, and a skier from the kids' own village has won Olympic gold in it twice. Anna and Magnus explain the wall of snow, how to read a jump name (every word is a flip), why arms in means spin faster, and how gymnasts become aerialists by way of trampolines and a pond full of bubbles - then tell the 2026 Olympic team final to its last jump. Plus moguls that creep uphill, halfpipe, big air, and where a child starts.</description>
+      <itunes:summary>Bristol Mountain's secret superpower is aerial skiing, and a skier from the kids' own village has won Olympic gold in it twice. Anna and Magnus explain the wall of snow, how to read a jump name (every word is a flip), why arms in means spin faster, and how gymnasts become aerialists by way of trampolines and a pond full of bubbles - then tell the 2026 Olympic team final to its last jump. Plus moguls that creep uphill, halfpipe, big air, and where a child starts.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-last-jump-aerials-and-the-flying-skiers.mp3" length="22461750" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep21</guid>
+      <pubDate>Thu, 31 Dec 2026 04:47:00 +0000</pubDate>
+      <itunes:duration>00:30:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>

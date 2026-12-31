@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Three Seconds of Sky"
+    },
+    {
+      "startTime": 120.3,
+      "title": "A Wall of Snow"
+    },
+    {
+      "startTime": 259.5,
+      "title": "Reading the Code"
+    },
+    {
+      "startTime": 412.0,
+      "title": "Five Judges"
+    },
+    {
+      "startTime": 471.7,
+      "title": "Arms In, Spin Faster"
+    },
+    {
+      "startTime": 595.8,
+      "title": "Gymnasts, Trampolines, and a Pond of Bubbles"
+    },
+    {
+      "startTime": 777.8,
+      "title": "Four Olympians From One Mountain"
+    },
+    {
+      "startTime": 864.8,
+      "title": "The Boy From Your Village"
+    },
+    {
+      "startTime": 1000.4,
+      "title": "The Last Jump"
+    },
+    {
+      "startTime": 1179.3,
+      "title": "Circus Flips and Ski Ballet"
+    },
+    {
+      "startTime": 1274.8,
+      "title": "Bumps That Walk Uphill"
+    },
+    {
+      "startTime": 1433.1,
+      "title": "Halfpipe and Big Air"
+    },
+    {
+      "startTime": 1681.8,
+      "title": "Where a Kid Begins"
+    }
+  ]
+}
