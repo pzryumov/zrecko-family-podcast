@@ -280,5 +280,18 @@
       <itunes:duration>00:30:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 22: The Mountain That Works All Night: Snow Guns, Groomers, and Chairlifts</title>
+      <itunes:title>The Mountain That Works All Night: Snow Guns, Groomers, and Chairlifts</itunes:title>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>While the kids sleep, a ski mountain is rebuilt. Anna and Magnus explain the machine on top of the hill: the old car and rope on a sheep pasture, the chairlift that came from a banana loader and was tested on roller skates, the fast chair that lets go of the rope, snow guns that shoot water and let the cold air do the rest, why dry air makes snow above freezing, and a twelve-ton groomer hanging from a rope thinner than a finger, combing the snow into corduroy.</description>
+      <itunes:summary>While the kids sleep, a ski mountain is rebuilt. Anna and Magnus explain the machine on top of the hill: the old car and rope on a sheep pasture, the chairlift that came from a banana loader and was tested on roller skates, the fast chair that lets go of the rope, snow guns that shoot water and let the cold air do the rest, why dry air makes snow above freezing, and a twelve-ton groomer hanging from a rope thinner than a finger, combing the snow into corduroy.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/the-mountain-that-works-all-night-snow-guns-groomers-and-chairlifts.mp3" length="18980924" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep22</guid>
+      <pubDate>Thu, 31 Dec 2026 04:58:00 +0000</pubDate>
+      <itunes:duration>00:25:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
