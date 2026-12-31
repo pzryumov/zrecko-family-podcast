@@ -306,5 +306,18 @@
       <itunes:duration>00:28:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Ep 24: A Hundred Wins and Nine Reindeer: Mikaela Shiffrin and the Race Through the Gates</title>
+      <itunes:title>A Hundred Wins and Nine Reindeer: Mikaela Shiffrin and the Race Through the Gates</itunes:title>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>The first of two episodes on ski racing, a companion to the swimming and tennis episodes. How a ski race works, why slalom racers punch the poles, and how they memorise a course they are not allowed to practise on. Then Mikaela Shiffrin: first win at seventeen, an Olympics with nothing, a crash that made her afraid, a hundred wins, gold again twelve years after the first, and a herd of nine reindeer. Plus the girl from Vermont who fell and still won.</description>
+      <itunes:summary>The first of two episodes on ski racing, a companion to the swimming and tennis episodes. How a ski race works, why slalom racers punch the poles, and how they memorise a course they are not allowed to practise on. Then Mikaela Shiffrin: first win at seventeen, an Olympics with nothing, a crash that made her afraid, a hundred wins, gold again twelve years after the first, and a herd of nine reindeer. Plus the girl from Vermont who fell and still won.</itunes:summary>
+      <enclosure url="https://pzryumov.github.io/zrecko-family-podcast/audio/a-hundred-wins-and-nine-reindeer-mikaela-shiffrin.mp3" length="17762388" type="audio/mpeg"/>
+      <guid isPermaLink="false">zrecko-ep24</guid>
+      <pubDate>Thu, 31 Dec 2026 05:15:00 +0000</pubDate>
+      <itunes:duration>00:24:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
